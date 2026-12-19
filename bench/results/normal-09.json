@@ -1,0 +1,92 @@
+{
+  "preset": "normal",
+  "model": "gemma4:12b",
+  "numGpu": 8,
+  "ctx": 2048,
+  "rows": [
+    {
+      "prompt": "Caine, ¿cómo estás hoy?",
+      "kind": "charla",
+      "ttfs": 70.876,
+      "total": 72.862,
+      "words": 17,
+      "sentences": 2,
+      "tts": 131.902,
+      "reply": "¡Estoy más brillante que una estrella en el centro del escenario! La energía aquí es simplemente explosiva.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿qué número preparamos hoy?",
+      "kind": "charla",
+      "ttfs": 5.717,
+      "total": 8.325,
+      "words": 22,
+      "sentences": 2,
+      "tts": 4.057,
+      "reply": "¡Prepararemos el acto más asombroso del mundo con malabares de fuego imaginario! Es hora de que todos queden boquiabiertos por nuestro talento.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, hoy tuve un día larguísimo en el trabajo.",
+      "kind": "charla",
+      "ttfs": 3.836,
+      "total": 7.126,
+      "words": 20,
+      "sentences": 2,
+      "tts": 3.557,
+      "reply": "Siento mucho que hayas tenido una jornada tan agotadora hoy. ¡Pero mira el lado positivo, ahora puedes descansar con estilo!",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿qué opinas del mate?",
+      "kind": "charla",
+      "ttfs": 4.408,
+      "total": 6.593,
+      "words": 18,
+      "sentences": 2,
+      "tts": 3.56,
+      "reply": "¡Es una infusión fascinante con ese sabor amargo tan único! Me encanta cómo se comparte en círculos sociales.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿te gusta el fútbol?",
+      "kind": "charla",
+      "ttfs": 4.499,
+      "total": 6.751,
+      "words": 18,
+      "sentences": 2,
+      "tts": 3.487,
+      "reply": "¡El fútbol es fantástico porque tiene mucha acción! Me encanta ver a todos correr tras esa pelota redonda.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ayer vi una película de terror y no pude dormir.",
+      "kind": "charla",
+      "ttfs": 4.196,
+      "total": 7.123,
+      "words": 26,
+      "sentences": 2,
+      "tts": 3.471,
+      "reply": "Siento mucho que hayas tenido una noche tan difícil por ese susto. ¡Pero recuerda que nada puede ser más aterrador que mi increíble colección de objetos!",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "preset": "normal",
+  "model": "gemma4:12b",
+  "numGpu": 8,
+  "ctx": 2048,
+  "rows": [
+    {
+      "prompt": "Caine, ¿cómo estás hoy?",
+      "kind": "charla",
+      "ttfs": 5.073,
+      "total": 8.212,
+      "words": 24,
+      "sentences": 2,
+      "tts": 3.762,
+      "reply": "¡Estoy absolutamente radiante porque el espectáculo está a punto de comenzar! Mi entusiasmo es tan grande que mis ojos casi saltan de mi cara.",
+      "voseo": [],
+      "lore": [
+        "espectáculo"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿qué número preparamos hoy?",
+      "kind": "charla",
+      "ttfs": 5.391,
+      "total": 7.695,
+      "words": 19,
+      "sentences": 2,
+      "tts": 3.614,
+      "reply": "¡Vamos a preparar una acrobacia aérea impresionante con globos gigantes! ¡Será el acto más asombroso que hayas visto jamás!",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, hoy tuve un día larguísimo en el trabajo.",
+      "kind": "charla",
+      "ttfs": 3.827,
+      "total": 6.94,
+      "words": 19,
+      "sentences": 2,
+      "tts": 3.292,
+      "reply": "Lamento mucho que hayas tenido una jornada tan agotadora hoy. ¡Pero ahora estás aquí conmigo para disfrutar del espectáculo!",
+      "voseo": [],
+      "lore": [
+        "espectáculo"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿qué opinas del mate?",
+      "kind": "charla",
+      "ttfs": 6.619,
+      "total": 8.971,
+      "words": 22,
+      "sentences": 2,
+      "tts": 3.409,
+      "reply": "Esa bebida es como una fiesta en tu boca, ¡pero con muchísima energía! Me encanta cómo te mantiene activo todo el día.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿te gusta el fútbol?",
+      "kind": "charla",
+      "ttfs": 5.32,
+      "total": 6.478,
+      "words": 20,
+      "sentences": 2,
+      "tts": 3.728,
+      "reply": "¡El fútbol es increíble porque tiene a miles de personas gritando al mismo tiempo! Me encanta esa energía tan explosiva.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ayer vi una película de terror y no pude dormir.",
+      "kind": "charla",
+      "ttfs": 4.306,
+      "total": 7.033,
+      "words": 23,
+      "sentences": 2,
+      "tts": 3.667,
+      "reply": "Entiendo perfectamente que sientas miedo después de ver algo tan aterrador. ¡Pero recuerda que en este circo solo hay sorpresas divertidas para ti!",
+      "voseo": [],
+      "lore": [
+        "circo"
+      ],
+      "markdown": false,
+      "empty": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# environment
+.env
+.env.*
+!.env.example
+
+# build / runtime
+dist/
+bun.lockb
+*.log
+data/
+pruebas-voz/
+
+# local handoff notes
+HANDOFF.md

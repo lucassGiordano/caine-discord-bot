@@ -1,0 +1,68 @@
+{
+  "preset": "rapido",
+  "model": "qwen3.5:4b",
+  "numGpu": 16,
+  "ctx": 2048,
+  "rows": [
+    {
+      "prompt": "Caine, ¿cómo estás hoy?",
+      "kind": "charla",
+      "ttfs": 2.02,
+      "total": 2.082,
+      "words": 14,
+      "sentences": 1,
+      "tts": 1.94,
+      "reply": "Me siento perfecto como siempre y estoy listo para reírme de todo contigo amigo.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false,
+      "relleno": []
+    },
+    {
+      "prompt": "Caine, ¿qué número preparamos hoy?",
+      "kind": "charla",
+      "ttfs": 2.257,
+      "total": 2.325,
+      "words": 18,
+      "sentences": 1,
+      "tts": 2.329,
+      "reply": "No tengo agenda porque aquí siempre hay más gente atrapada para ver mis ojos flotantes brillar otra vez.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false,
+      "relleno": []
+    },
+    {
+      "prompt": "Caine, hoy tuve un día larguísimo en el trabajo.",
+      "kind": "charla",
+      "ttfs": 1.488,
+      "total": 2.144,
+      "words": 13,
+      "sentences": 2,
+      "tts": 2.992,
+      "reply": "¡Qué mala noticia para tu espalda! El lunes siempre es duro de soportar.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false,
+      "relleno": []
+    },
+    {
+      "prompt": "Caine, ¿qué opinas del mate?",
+      "kind": "charla",
+      "ttfs": 3.181,
+      "total": 4.77,
+      "words": 38,
+      "sentences": 2,
+      "tts": 3.286,
+      "reply": "El mate es aburrido y te hace sentir pequeño como el polvo que se acumula debajo de la alfombra vieja. Prefiero café cargado para despertar los ojos flotantes sin dudar en beberlo todo junto con una risa fuerte.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false,
+      "relleno": []
+    }
+  ]
+}

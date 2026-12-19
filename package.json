@@ -1,0 +1,22 @@
+{
+  "name": "caine-discord-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Discord voice bot driven by VoiceStudio (local TTS) and Ollama (local LLM)",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "register": "bun run scripts/register-commands.ts",
+    "guilds": "bun run scripts/guilds.ts",
+    "bench": "bun run bench/run.ts",
+    "smoke": "bun run scripts/smoke.ts",
+    "preflight": "bun run scripts/preflight.ts"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.0",
+    "discord.js": "^14.24.0",
+    "ffmpeg-static": "^5.3.0",
+    "libsodium-wrappers": "^0.7.15",
+    "opusscript": "^0.1.1"
+  }
+}

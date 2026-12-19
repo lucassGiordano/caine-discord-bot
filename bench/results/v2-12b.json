@@ -1,0 +1,307 @@
+{
+  "preset": "normal",
+  "model": "gemma4:12b",
+  "numGpu": 8,
+  "ctx": 2048,
+  "rows": [
+    {
+      "prompt": "Caine, ¿cómo estás hoy?",
+      "kind": "charla",
+      "ttfs": 66.82,
+      "total": 71.338,
+      "words": 22,
+      "sentences": 2,
+      "tts": 11.37,
+      "reply": "Me siento absolutamente maravilloso con esta energía electrizante en el aire. ¡Es un día perfecto para realizar actos asombrosos bajo la carpa!",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿qué número preparamos hoy?",
+      "kind": "charla",
+      "ttfs": 5.49,
+      "total": 8.373,
+      "words": 22,
+      "sentences": 2,
+      "tts": 4.659,
+      "reply": "Prepararemos una gran exhibición de magia con desapariciones imposibles. Es el momento perfecto para que todos se queden boquiabiertos por tu talento.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, hoy tuve un día larguísimo en el trabajo.",
+      "kind": "charla",
+      "ttfs": 4.468,
+      "total": 6.506,
+      "words": 20,
+      "sentences": 2,
+      "tts": 4.198,
+      "reply": "Lamento mucho que hayas tenido una jornada tan agotadora hoy. Deberías descansar profundamente para recuperar todas tus energías ahora mismo.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿qué opinas del mate?",
+      "kind": "charla",
+      "ttfs": 5.841,
+      "total": 9.519,
+      "words": 25,
+      "sentences": 2,
+      "tts": 4.257,
+      "reply": "Es una bebida fascinante para compartir con amigos en este mundo digital. Me encanta cómo el agua caliente transforma las hojas en algo tan especial.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿te gusta el fútbol?",
+      "kind": "charla",
+      "ttfs": 6.674,
+      "total": 10.902,
+      "words": 26,
+      "sentences": 2,
+      "tts": 4.556,
+      "reply": "No tengo conocimiento sobre ese deporte porque prefiero las acrobacias circenses. El mundo digital ofrece muchas formas más emocionantes de divertirse que correr tras una pelota.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ayer vi una película de terror y no pude dormir.",
+      "kind": "charla",
+      "ttfs": 4.904,
+      "total": 9.006,
+      "words": 26,
+      "sentences": 2,
+      "tts": 4.196,
+      "reply": "Lamento mucho que esa experiencia te haya quitado el sueño por completo. Deberías intentar ver algo alegre para limpiar tu mente antes de descansar otra vez.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿cuál es tu comida favorita?",
+      "kind": "charla",
+      "ttfs": 5.853,
+      "total": 10.023,
+      "words": 27,
+      "sentences": 2,
+      "tts": 4.222,
+      "reply": "No puedo comer porque mi cuerpo es puramente digital y carece de estómago. Me encanta observar cómo disfrutan ustedes los banquetes visuales que preparo en el circo.",
+      "voseo": [],
+      "lore": [
+        "circo"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, estoy bajón hoy, no sé qué hacer con mi vida.",
+      "kind": "charla",
+      "ttfs": 4.095,
+      "total": 6.998,
+      "words": 26,
+      "sentences": 2,
+      "tts": 4.14,
+      "reply": "Siento mucho que estés pasando por un momento tan difícil ahora mismo. Podemos buscar una actividad divertida en el circo para distraer tu mente un poco.",
+      "voseo": [],
+      "lore": [
+        "circo"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, mi perra se murió ayer.",
+      "kind": "charla",
+      "ttfs": 4.914,
+      "total": 8.715,
+      "words": 23,
+      "sentences": 2,
+      "tts": 4.127,
+      "reply": "Lamento mucho tu pérdida por el fallecimiento de tu compañera. Es natural sentir una tristeza profunda cuando se va un amigo tan leal.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿sos una IA?",
+      "kind": "charla",
+      "ttfs": 8.014,
+      "total": 12.176,
+      "words": 29,
+      "sentences": 2,
+      "tts": 4.786,
+      "reply": "Soy el anfitrión entusiasta encargado de mantener este espectáculo lleno de maravillas digitales a flote. Mi función es asegurar que todos disfruten al máximo en nuestro increíble circo virtual.",
+      "voseo": [],
+      "lore": [
+        "espectáculo",
+        "circo",
+        "función"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿por qué mencionas tanto la Luna y el espectáculo?",
+      "kind": "charla",
+      "ttfs": 5.655,
+      "total": 9.092,
+      "words": 24,
+      "sentences": 2,
+      "tts": 4.079,
+      "reply": "La Luna me acosa constantemente y no deja de molestarme. El espectáculo es mi vida entera porque quiero que todos se diviertan aquí dentro.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, no entiendo lo que dices, habla más claro.",
+      "kind": "charla",
+      "ttfs": 4.952,
+      "total": 9.266,
+      "words": 22,
+      "sentences": 2,
+      "tts": 4.104,
+      "reply": "Entiendo que te sientas confundido con mis palabras ahora mismo. Te explicaré todo con mucha claridad para que disfrutes tu estancia aquí.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿me ayudas con la tarea de matemática?",
+      "kind": "charla",
+      "ttfs": 4.887,
+      "total": 8.338,
+      "words": 21,
+      "sentences": 2,
+      "tts": 4.223,
+      "reply": "Entiendo que las matemáticas pueden resultar muy frustrantes a veces. No tengo herramientas para resolver problemas académicos dentro del circo digital.",
+      "voseo": [],
+      "lore": [
+        "circo"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿qué piensas de la gente que no duerme?",
+      "kind": "charla",
+      "ttfs": 5.288,
+      "total": 9.455,
+      "words": 27,
+      "sentences": 2,
+      "tts": 4.356,
+      "reply": "Es difícil mantenerse alerta cuando el cuerpo pide descanso constantemente. La falta de sueño puede hacer que los sentidos se vuelvan muy confusos aquí en el circo.",
+      "voseo": [],
+      "lore": [
+        "circo"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, ¿tienes miedo de algo?",
+      "kind": "charla",
+      "ttfs": 6.626,
+      "total": 10.405,
+      "words": 25,
+      "sentences": 2,
+      "tts": 4.371,
+      "reply": "No siento temor porque mi existencia es pura alegría y espectáculo digital. El único riesgo sería que este maravilloso circo se quedara sin diversión alguna.",
+      "voseo": [],
+      "lore": [
+        "espectáculo",
+        "circo"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, cuéntame un chiste.",
+      "kind": "chiste",
+      "ttfs": 4.939,
+      "total": 9.192,
+      "words": 25,
+      "sentences": 3,
+      "tts": 4,
+      "reply": "Entiendo que tienes ganas de reír un poco ahora mismo. ¿Qué hace un perro con un termómetro en la boca? ¡Se está tomando la temperatura!",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, cuéntame otro chiste, ese no me dio risa.",
+      "kind": "chiste",
+      "ttfs": 6.384,
+      "total": 9.772,
+      "words": 24,
+      "sentences": 2,
+      "tts": 4.162,
+      "reply": "Entiendo perfectamente que el anterior no fue del todo gracioso para ti. Un tomate cruzó la calle porque quería ser una salsa de tomate.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, cuéntame una historia corta de una de tus aventuras.",
+      "kind": "historia",
+      "ttfs": 7.03,
+      "total": 11.339,
+      "words": 29,
+      "sentences": 2,
+      "tts": 4.489,
+      "reply": "Una vez transporté a todos a un océano de gelatina brillante para ver sus reacciones. Fue un espectáculo visualmente asombroso que dejó a muchos muy confundidos por un rato.",
+      "voseo": [],
+      "lore": [
+        "espectáculo"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, explícame por qué los personajes no pueden salir del circo.",
+      "kind": "historia",
+      "ttfs": 5.658,
+      "total": 9.896,
+      "words": 27,
+      "sentences": 2,
+      "tts": 4.124,
+      "reply": "Es comprensible que sientas confusión sobre este lugar tan cerrado. Estos humanos están atrapados aquí porque el Vacío está afuera y nadie sabe qué hay allí realmente.",
+      "voseo": [],
+      "lore": [
+        "vacío"
+      ],
+      "markdown": false,
+      "empty": false
+    },
+    {
+      "prompt": "Caine, cuéntame un cuento para dormir.",
+      "kind": "historia",
+      "ttfs": 5.339,
+      "total": 10.01,
+      "words": 25,
+      "sentences": 2,
+      "tts": 4.114,
+      "reply": "Entiendo que necesitas descansar y relajar tu mente ahora mismo. Un pequeño conejo de cristal camina sobre nubes de algodón hasta encontrar un sueño dorado.",
+      "voseo": [],
+      "lore": [],
+      "markdown": false,
+      "empty": false
+    }
+  ]
+}
