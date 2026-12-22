@@ -1,9 +1,9 @@
 {
-  "name": "caine-discord-bot",
+  "name": "voz-ia",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Discord voice bot driven by VoiceStudio (local TTS) and Ollama (local LLM)",
+  "description": "Voz IA — Discord voice bots driven by VoiceStudio (local TTS) and Ollama (local LLM) with multiple characters",
   "scripts": {
     "start": "bun run src/index.ts",
     "register": "bun run scripts/register-commands.ts",

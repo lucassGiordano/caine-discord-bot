@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "caine-discord-bot",
+      "name": "voz-ia",
       "dependencies": {
         "@discordjs/voice": "^0.19.0",
         "discord.js": "^14.24.0",

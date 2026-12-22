@@ -1,6 +1,8 @@
-# CAINE — bot de voz para Discord
+# Voz IA — bot de voz para Discord
 
-Bot que habla en canales de voz usando **VoiceStudio** (TTS local, perfil clonado `CAINE-FISH`) y piensa con **Ollama** (LLM local). Sin nube.
+Bots de voz para Discord con personalidad propia. **Voz IA** es el proyecto y **CAINE** es su primer personaje (hoy el único implementado); se pueden sumar más en `src/characters.ts`.
+
+Habla en canales de voz usando **VoiceStudio** (TTS local, perfil clonado `CAINE-FISH`) y piensa con **Ollama** (LLM local). Sin nube.
 
 ```
 Discord ──slash command──> bot ──/v1/audio/speech──> VoiceStudio ──PCM 24k──> ffmpeg 48k
@@ -84,7 +86,7 @@ scripts.
 | `/ia pregunta:` | Consulta a Ollama y responde **en voz alta** |
 | `/escuchar modo:` | `off` · `mencion` (solo si lo nombran) · `todos` (a cualquiera del canal) |
 | `/modo perfil:` | `rapido` · `normal` · `calidad` (ver abajo) |
-| `/personaje nombre:` | Cambia el personaje activo (hoy solo `caine`) |
+| `/personaje nombre:` | Cambia el personaje activo (por ahora solo `caine`; se agregan en `src/characters.ts`) |
 | `/voz perfil:` | Cambia la voz de ese servidor |
 | `/recordar nota:` | Guarda algo que debe recordar en este servidor |
 | `/notas` | Muestra lo que recuerda |
@@ -117,7 +119,7 @@ El preset se aplica con `applyPreset()` en `src/presets.ts`, que escribe sobre `
 
 ## Personajes
 
-Un personaje (`src/characters.ts`) es todo lo que cambia al cambiarlo: hoja de personalidad, voz, palabras que lo despiertan y preset por defecto. Agregar otro es una entrada más, ningún otro archivo necesita saberlo.
+Voz IA está pensado para tener varios personajes; **CAINE** es el primero. Un personaje (`src/characters.ts`) es todo lo que cambia al cambiarlo: hoja de personalidad, voz, palabras que lo despiertan y preset por defecto. Agregar otro es una entrada más, ningún otro archivo necesita saberlo.
 
 ```ts
 caine: {
